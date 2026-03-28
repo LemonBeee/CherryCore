@@ -1,0 +1,7 @@
+{
+    "pack": {
+      "min_format": 65,
+      "max_format": 120,
+      "description": [{"text":"CherryCore\n","bold":true,"color":"#e19393"},{"text":"Version: 1.0","bold":true,"color":"#e19393"}]
+    }
+}
